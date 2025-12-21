@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://tmiteki7b62l"]
+
+[ext_resource type="Script" uid="uid://vuyvj2e1axu3" path="res://options.gd" id="1_uamir"]
+
+[node name="Option" type="TextEdit"]
+offset_right = 119.0
+offset_bottom = 61.0
+script = ExtResource("1_uamir")

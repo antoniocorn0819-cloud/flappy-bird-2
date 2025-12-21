@@ -1,34 +1,13 @@
-[gd_scene load_steps=6 format=3 uid="uid://h4bkjm11ccip"]
+[gd_scene load_steps=3 format=3 uid="uid://0cg6q148bcun"]
 
 [ext_resource type="Script" uid="uid://cb0us0tvwt5oy" path="res://Code/the_game.gd" id="1_2p1rv"]
-[ext_resource type="PackedScene" uid="uid://by7c2g4e2fh77" path="res://Scenes/Character.tscn" id="1_wsckl"]
-[ext_resource type="PackedScene" uid="uid://b5gesppnvwj64" path="res://Scenes/timer.tscn" id="3_2p1rv"]
-[ext_resource type="PackedScene" uid="uid://dwsuyysqgkngg" path="res://Scenes/Stopwatch.tscn" id="4_xtsln"]
-[ext_resource type="PackedScene" uid="uid://167rdrc34kdq" path="res://Scenes/boundary.tscn" id="5_is7xh"]
+[ext_resource type="PackedScene" uid="uid://co8eug5rbhxh5" path="res://Scenes/the_ui.tscn" id="2_ykltw"]
 
-[node name="The Game" type="Node2D"]
+[node name="the game" type="Node2D"]
+process_mode = 3
 script = ExtResource("1_2p1rv")
 
-[node name="Character" parent="." instance=ExtResource("1_wsckl")]
+[node name="The UI" parent="." instance=ExtResource("2_ykltw")]
 
 [node name="Camera2D" type="Camera2D" parent="."]
 zoom = Vector2(0.595, 0.595)
-
-[node name="Spawner" parent="." instance=ExtResource("3_2p1rv")]
-position = Vector2(1100, 0)
-
-[node name="Stopwatch" parent="." instance=ExtResource("4_xtsln")]
-offset_left = -960.0
-offset_top = -523.0
-offset_right = -844.0
-offset_bottom = -474.0
-
-[node name="BoundaryContainer" type="Node2D" parent="."]
-
-[node name="Boundary2" parent="BoundaryContainer" instance=ExtResource("5_is7xh")]
-position = Vector2(0, -580)
-
-[node name="Boundary" parent="BoundaryContainer" instance=ExtResource("5_is7xh")]
-position = Vector2(0, 580)
-
-[connection signal="Death" from="Character" to="." method="_on_character_death"]

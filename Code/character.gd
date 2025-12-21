@@ -4,8 +4,6 @@ extends CharacterBody2D
 @onready var JUMP_VELOCITY = Master.JUMP_VELOCITY
 @onready var DRAG_COEFFICIENT = Master.DRAG_COEFFICIENT
 
-signal Death
-
 func _physics_process(delta):
 	# Add the gravity.
 	velocity.y += GRAVITY * delta
@@ -21,4 +19,4 @@ func _physics_process(delta):
 	move_and_slide()
 
 func death():
-	Death.emit()
+	Master.Death.emit()

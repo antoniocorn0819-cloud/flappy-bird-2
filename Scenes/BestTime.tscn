@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://3n7pf2pcn1l7"]
+
+[ext_resource type="Script" uid="uid://equ4iekbh0s7" path="res://label.gd" id="1_psuoa"]
+
+[node name="BESTTIME" type="Label"]
+offset_right = 211.0
+offset_bottom = 93.0
+theme_override_colors/font_color = Color(0.93126583, 0.65234435, 0.6116331, 1)
+theme_override_font_sizes/font_size = 48
+text = "BEST TIME: 0.0"
+script = ExtResource("1_psuoa")

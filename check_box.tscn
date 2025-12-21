@@ -1,0 +1,27 @@
+[gd_scene load_steps=2 format=3 uid="uid://brkx5fsvva8ul"]
+
+[ext_resource type="Script" uid="uid://div7t7ri66byb" path="res://check_box.gd" id="1_k0fhe"]
+
+[node name="CheckBox" type="CheckBox"]
+offset_left = 96.76256
+offset_top = 110.7
+offset_right = 222.76256
+offset_bottom = 141.7
+scale = Vector2(3.075, 3.075)
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_colors/font_focus_color = Color(0.9572943, 0.96269685, 0.8182266, 1)
+theme_override_colors/font_hover_color = Color(0.8388969, 0.83889705, 0.8388975, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.20871013, 0.20871016, 0.20871013, 1)
+theme_override_colors/font_disabled_color = Color(0.2051171, 0.20511758, 0.20511723, 0.5019608)
+theme_override_colors/font_outline_color = Color(1, 0, 1, 1)
+theme_override_colors/icon_normal_color = Color(0.581033, 0.58103293, 0.5810329, 1)
+theme_override_colors/icon_focus_color = Color(0.008202022, 0.008202025, 0.008202025, 1)
+theme_override_colors/icon_pressed_color = Color(0.033853278, 0.033853278, 0.033853274, 1)
+theme_override_colors/icon_hover_color = Color(0.0885599, 0.0885599, 0.0885599, 1)
+theme_override_colors/icon_hover_pressed_color = Color(0.07683582, 0.07683582, 0.07683582, 1)
+theme_override_colors/icon_disabled_color = Color(0.07683582, 0.07683582, 0.07683582, 0.4)
+theme_override_colors/checkbox_checked_color = Color(0.09239707, 0.09239706, 0.09239706, 1)
+theme_override_colors/checkbox_unchecked_color = Color(0.39688927, 0.39688927, 0.39688924, 1)
+button_pressed = true
+text = "QUICKSTART"
+script = ExtResource("1_k0fhe")

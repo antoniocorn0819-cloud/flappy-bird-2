@@ -17,8 +17,6 @@ func _physics_process(delta):
 	speed += ACCELERATION
 	check_death()
 
-
-
 func check_death():
 	if abs(position.x) >= DEATHCONST:
 		queue_free()
