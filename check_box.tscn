@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://brkx5fsvva8ul"]
 
-[ext_resource type="Script" uid="uid://div7t7ri66byb" path="res://check_box.gd" id="1_k0fhe"]
+[ext_resource type="Script" uid="uid://div7t7ri66byb" path="res://Code/check_box.gd" id="1_k0fhe"]
 
 [node name="CheckBox" type="CheckBox"]
 offset_left = 96.76256

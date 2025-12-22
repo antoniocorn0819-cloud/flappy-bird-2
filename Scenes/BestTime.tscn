@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://3n7pf2pcn1l7"]
 
-[ext_resource type="Script" uid="uid://equ4iekbh0s7" path="res://label.gd" id="1_psuoa"]
+[ext_resource type="Script" uid="uid://equ4iekbh0s7" path="res://Code/label.gd" id="1_psuoa"]
 
 [node name="BESTTIME" type="Label"]
 offset_right = 211.0
